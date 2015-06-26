@@ -47,7 +47,7 @@ var client = new irc.client(options);
 ### Events
 
 - **PONG** event has changed and no longer return the latency. We tried to PING Twitch servers using WebSocket but they don't PONG us back ;-(
-- **CHAT** and **ACTION** events have changed a lot. It is now triggered when the client sends a message, so be careful. We are also sending you exactly what Twitch sends you when you receive a message. We still had to make some changes to make it not crash your application. Empty tag values now return ``null`` instead of ``true``, ``0`` and ``1`` values are returned as booleans, ``emotes`` is transformed to an object but the raw data is sent in the ``emotes-raw`` tag. No more ``specials`` tag, use the new ``user-type`` by Twitch.
+- **CHAT** and **ACTION** events have changed a lot. It is now triggered when the client sends a message with ``client.say()`` and ``client.action()``, so be careful. We are also sending you exactly what Twitch sends you when you receive a message. We still had to make some changes to make it not crash your application. Empty tag values now return ``null`` instead of ``true``, ``0`` and ``1`` values are returned as booleans, ``emotes`` is transformed to an object but the raw data is sent in the ``emotes-raw`` tag. No more ``specials`` tag, use the new ``user-type`` by Twitch.
 ```javascript
 { color: '#FFFFFF',
   'display-name': 'Schmoopiie',
