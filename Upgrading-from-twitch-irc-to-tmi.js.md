@@ -123,7 +123,7 @@ The logger has changed a lot. We have made it compatible with browsers. There is
 
 ### Group chat
 
-Group chat is supported but it is still using the IRC protocol. As soon as Twitch releases a WebSocket server for group chat we will work on it. Since we are using IRC, it is not compatible with browsers. Group chat doesn't return a lot of informations when viewers are chatting, we are planning to improve it but it's not a priority as long as it is not using WebSocket.
+Group chat is working but might be buggy at this time. Whispers are working though.
 
 ### API and OAUTH
 
