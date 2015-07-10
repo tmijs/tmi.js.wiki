@@ -1,1 +1,1 @@
-Welcome to the tmi.js wiki!
+### documentation is available on http://www.tmijs.org/
