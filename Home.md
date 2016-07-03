@@ -1,1 +1,1 @@
-### documentation is available on http://www.tmijs.org/
+### Documentation is available on [tmijs.org](https://tmijs.org/)
