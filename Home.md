@@ -1,1 +1,1 @@
-### Documentation is available on [tmijs.org](https://tmijs.org/)
+### Documentation is available [here](https://github.com/tmijs/docs/tree/gh-pages/_posts/v1.4.2)
